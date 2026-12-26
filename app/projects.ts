@@ -17,7 +17,7 @@ export const projects = [
       "A contract-first TypeScript framework for building production-ready web applications.",
     href: "https://beignetjs.com",
     artwork: "/records/beignet-text-free.webp",
-    color: "#3c2822",
+    color: "#254fd9",
   },
 ] as const;
 
