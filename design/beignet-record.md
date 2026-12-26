@@ -1,13 +1,20 @@
 # Beignet record artwork
 
-- Asset: `public/records/beignet-text-free.webp` (768 × 768, WebP quality 90).
-- Generated with the built-in imagegen tool on November 8, 2026.
-- Brand reference: the Happy Puff mascot and warm palette on
-  [Beignet's live website](https://www.beignetjs.com/), matching the
-  `codex/docs-branding-dependencies` branch in the Beignet repository.
-- Inputs: the previous Beignet sleeve (edit target), a rendering of the new
-  `apps/docs/app/icon.svg` (brand reference), and the Haunter sleeve (style reference).
+The [Sunny mascot](https://www.beignetjs.com/beignet.svg) appears on the
+[Beignet site](https://www.beignetjs.com/) with a single four-point sparkle.
+The sleeve background, spine and vinyl label use the site's blue accent
+(`#254fd9`). The sleeve stays free of lettering so Sunny is legible at small sizes.
+
+The built-in imagegen tool produced this sleeve on December 26, 2026.
+The final asset is `public/records/beignet-text-free.webp` (768 × 768, WebP
+quality 90).
+
+## References in order
+
+1. The previous Beignet sleeve from November 8, 2026.
+2. The site's `beignet.svg` rendered on `#254fd9`.
+3. The Haunter sleeve for the print texture and worn edges.
 
 ## Final prompt
 
-Use case: precise-object-edit. Asset type: square vinyl record sleeve texture for a personal portfolio website. Image 1 is the EDIT TARGET: the existing Beignet record sleeve. Image 2 is the authoritative NEW Beignet branding mascot, the Happy Puff golden pastry with a cream sugar cap and little smiling face. Image 3 is a sibling record sleeve and STYLE REFERENCE only. Update Image 1 for the new branding: replace the old purple abstract forms with ONE large recognizable rendition of the exact Happy Puff mascot from Image 2. Preserve its distinctive irregular softly rounded tilted quadrilateral silhouette, wavy cream cap, dark brown outline, two short rounded eye strokes and small smile, with same proportions as logo reference. Use flat printed golden ochre #e6a34b and warm ivory #fff8e8 with dark brown #472a22; background rich warm chocolate #3c2822 instead of navy. Center mascot occupying about 68 percent of sleeve width, fully visible with generous surrounding negative space. Keep vintage screen-printed 1970s independent record art feel with paper grain, slightly faded ink, worn cream corners and scuffed edges consistent with Image 1 and Image 3. Keep square edge-to-edge front-cover composition, flat straight-on view, no perspective, no vinyl or props, no external background. All artwork is flat ink with authentic aging, not 3D, no gradients or glows. No text, letters, numbers, typography, stickers, extra shapes, or additional characters. Output one square cover.
+> Use case: precise-object-edit. Create one square, text-free record sleeve texture for a portfolio. Image 1 is the EDIT TARGET, the old Beignet record sleeve. Image 2 is the authoritative new logo and color reference, Sunny on Beignet blue. Image 3 is a sibling sleeve for paper texture and edge wear only. Replace the entire brown field and old outlined pastry from Image 1 with the royal blue #254FD9 and the exact unoutlined logo from Image 2. Print that logo as provided, scaled proportionally to about 71% of the sleeve width including its single four-point sparkle at upper left, centered with generous blue margins on all sides. Match the exact silhouette, tilt and facial expression in Image 2. Keep the golden face #FFB82E, burnt orange lower band #EE7117, floating wavy ivory sugar highlight #FFFAE5, two solid dark oval eyes and wide open dark smile #2D1C1F, and one orange sparkle #FFA21B. Preserve crisp edges and bright flat colors under subtle fine vintage screen-print grain. Retain Image 1's lightly scuffed paper, thin worn cream edges and rubbed corners, as in Image 3. Straight-on, full bleed square artwork only. No lettering, numbers, outlines, additional shapes, shadows, gradients, glow, vinyl, props, perspective or external background.
